@@ -36,7 +36,7 @@ services:
       - ../..:/repo:ro
 
   grafana:
-    image: grafana/grafana:13.2.3@sha256:b28bae15e219c998fb0e0424ed724930cc61b1f61fb404d47c862f9a23f9e572
+    image: grafana/grafana:13.4.0@sha256:0dcf4655bb133fe9f477dadc16c89b28d3da234b4598221ea693c391ac0d68b2
     entrypoint: ["/usr/share/grafana/bin/grafana"]
     working_dir: /repo
     volumes:
